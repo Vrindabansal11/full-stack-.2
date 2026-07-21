@@ -1,0 +1,5 @@
+# Ignore generated project artifacts
+exp1/node_modules/
+exp1/dist/
+exp1/.vercel/
+
