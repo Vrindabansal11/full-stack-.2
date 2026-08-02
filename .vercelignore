@@ -1,0 +1,12 @@
+# Ignore all files by default
+*
+
+# Only include the exp2 directory
+!exp2
+!exp2/**
+!vercel.json
+!.vercelignore
+
+# Ignore node_modules and lock files in root (use local ones in projects)
+/node_modules
+/package-lock.json
