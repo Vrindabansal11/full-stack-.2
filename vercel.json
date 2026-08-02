@@ -1,0 +1,18 @@
+{
+  "buildCommand": "echo 'Build handled by individual projects'",
+  "outputDirectory": ".",
+  "projects": [
+    {
+      "name": "exp1.1.2",
+      "rootDirectory": "exp2/exp1.1.2",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
+    },
+    {
+      "name": "exp1.2.1",
+      "rootDirectory": "exp2/exp1.2.1",
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
+    }
+  ]
+}
