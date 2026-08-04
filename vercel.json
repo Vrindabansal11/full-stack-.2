@@ -13,13 +13,8 @@
     },
     {
       "src": "exp3/package.json",
-      "use": "@vercel/node"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/exp3/(.*)",
-      "dest": "exp3/server.js"
+      "use": "@vercel/static-build",
+      "config": { "distDir": "dist" }
     }
   ]
 }
