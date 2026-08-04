@@ -13,6 +13,13 @@
       "rootDirectory": "exp2/exp1.2.1",
       "buildCommand": "npm run build",
       "outputDirectory": "dist"
+    },
+    {
+      "name": "exp3",
+      "rootDirectory": "exp3",
+      "buildCommand": "npm install",
+      "outputDirectory": ".",
+      "startCommand": "npm start"
     }
   ]
 }
