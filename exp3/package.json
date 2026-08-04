@@ -1,0 +1,17 @@
+{
+  "name": "exp3",
+  "version": "1.0.0",
+  "description": "Node.js backend project",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
